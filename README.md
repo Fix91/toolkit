@@ -56,7 +56,7 @@ $ npm install @actions/http-client
 ```
 <br/>
 
-:pencil2: [@actions/io](packages/io)
+:pencril2: [@actions/io](packages/io)
 
 Provides disk i/o functions like cp, mv, rmRF, which etc. Read more [here](packages/io)
 
